@@ -1,0 +1,1 @@
+BehaviorDEPOT comes with demo data that can be used to test installation and preview the main features.
