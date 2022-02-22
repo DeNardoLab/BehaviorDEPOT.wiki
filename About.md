@@ -1,0 +1,1 @@
+BehaviorDEPOT was developed by the DeNardo Lab at UCLA.
