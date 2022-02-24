@@ -54,6 +54,18 @@ This section will demonstrate how to run a session in the Analysis Module:
 
 ## Running Batch Analysis
 
-## Converting Human Annotations to hB Files
+## Converting Human Annotations to hB Files (In Progress)
+1) Save manual annotations as a 3 column table (1st: Start Frame, 2nd: Stop Frame, 3rd: Behavior Label)
+    - Function is compatible with data tables in .mat or .csv files
+    ** To import data from larger excel/csv files, select "import data" in Matlab and create 3 column tables for each video analyzed. After importing data as a table, save the table file as a .mat
 
+2) Run convertHumanAnnotations function in Matlab
+    - Inputs: 
+      - 1) table_filename: str/char pointing to MATLAB table file (requires path if not in current directory)
+      - 2) total_frames: int, optional total number of frames in analyzed video
+        - NOTE: if total_frames is empty, function will use the video file IF IN SAME FOLDER AS INPUT TABLE
+      - 3) output_filename: str/char, optional; (default behavior = hB_[original filename])
+  
+3) Results will be saved as an hBehavior structure (similar in format to Behavior structures from Analysis Module)
+    - File name will be 'hB_[original filename]' or named as [output_filename] if applicable
 
