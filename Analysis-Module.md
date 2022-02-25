@@ -1,4 +1,8 @@
-# Getting Started with BehaviorDEPOT
+# Analysis Module
+
+(description of module)
+
+## Using the Analysis Module
 
 ## Formatting Data
 
