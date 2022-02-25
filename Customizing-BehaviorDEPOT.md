@@ -4,13 +4,18 @@ If you’re curious about any of the code, want to tweak it, or create your own 
 
 ## How to Build a Classifier
 
+### Classifier Templates
+
+### Classifier Support Functions
+
+
 ## Customizing Existing Classifiers
 
 ### How to Edit Default Values
 
 ## How to Add New Metrics
 
-## Adding Custom Classifiers to BehaviorDEPOT
+## Adding Custom Classifiers
 
 ## Editing Default Session Parameters for BehaviorDEPOT GUI
 
