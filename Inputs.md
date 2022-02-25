@@ -10,4 +10,6 @@ Formats currently supported: MP4 and AVI
 ## Pose-estimation File
 The default pose-estimation software for BehaviorDEPOT is DeepLabCut (https://github.com/DeepLabCut/DeepLabCut).
 
-Accepted pose-estimation file formats include CSV and H5.  
+Accepted pose-estimation file formats include CSV and H5.
+
+## Cue File (Optional)
