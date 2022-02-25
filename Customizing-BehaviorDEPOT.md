@@ -8,6 +8,8 @@ If you’re curious about any of the code, want to tweak it, or create your own 
 
 ### How to Edit Default Values
 
+## How to Add New Metrics
+
 ## Adding Custom Classifiers to BehaviorDEPOT
 
 ## Editing Default Session Parameters for BehaviorDEPOT GUI
