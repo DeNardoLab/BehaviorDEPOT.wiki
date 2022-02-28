@@ -1,5 +1,3 @@
-# Analysis Module Description
-
 The BehaviorDEPOT Analysis Module reads in behavior footage and pose-tracking information and outputs structures containing information about a variety of metrics (e.g. velocity, point-point distances, angle info) as well as bout-wise and vectorized representations of any behaviors tracked. The Analysis Module can also perform analysis for particular behavioral tasks, such as Elevated Plus Maze and Open Field tasks. Additional ROIs can be added and analyzed as needed. Optional time-locked cue information can also be incorporated into the analysis.  
 
 For an extended description of the Analysis Module methodology, please our pre-print: https://www.biorxiv.org/content/10.1101/2021.06.20.449150v2
