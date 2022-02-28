@@ -85,7 +85,7 @@ This section will demonstrate how to run a session in the Analysis Module:
 
 The required input structure for batch processing:  
     - Grandparent folder, which is selected for analysis.  
-        - Parent folder 1 (Containing exclusively a single, matching pair of spreadsheet and video files)  
-        - Parent folder 2 (same as above)  
-        - Parent folder n (same as above)  
+        -- Parent folder 1 (Containing exclusively a single, matching pair of spreadsheet and video files)  
+        -- Parent folder 2 (same as above)  
+        -- Parent folder n (same as above)  
         **A single event file can also be included, and must be indicated with ‘cue’ in the filename (eg myevents_cue.csv)**  
