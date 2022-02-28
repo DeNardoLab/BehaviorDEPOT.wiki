@@ -84,8 +84,31 @@ Allows user to choose a batch of BehDEPOT-analyzed files (with associated hBehav
 # Classifier Optimization Module
 Allows user to choose a behavior classifier, 1-2 classifier parameters (i.e. thresholds), a range of test values, and a human annotation file to quickly examine effects of chosen values on classifier performance (reporting F1 score and ROC-based AUC values for range of tested parameters)
 ## Inputs
+- The Optimization Module is designed to input a BehaviorDEPOT 'analyzed' folder and an associated 'hB' human labels file.
+
 ## Usage
+1) Select the 'Classifier Optimization' button from the BehaviorDEPOT GUI.
+2) Select a BehaviorDEPOT 'analyzed' folder to use for optimization.
+3) Select an 'hB' human annotations file associated with the previously chosen 'analyzed' folder.
+4) Select a behavior to optimize (from the hB file).
+5) Select a classifier to use for optimization.
+6-7) You will be prompted to select 2 parameters to use for optimization. Other parameters can be tested using iterative rounds of optimization.
+8) Input a list of values for each parameter to test (can be any number of values; list can be comma or space separated).
+9) Results will be saved in the same folder as the input data.
+
+
 ## Outputs
+### F1 Scores
+- This plot displays F1 scores for each combination of parameter values chosen.  
+![f1_scores](https://user-images.githubusercontent.com/25350601/156066913-7b778549-88df-41e7-9b28-42a6ee6b6f71.jpg)
+
+### Precision/Recall
+- This plot displays the precision and recall for each combination of parameter values chosen.  
+![Precision_Recall](https://user-images.githubusercontent.com/25350601/156067004-25342edc-f2bf-4fb8-a347-0d6ecf495004.jpg)
+
+### oResults.mat
+- Structure containing all data displayed in plots.  
+![oresults_struct_interior](https://user-images.githubusercontent.com/25350601/156067061-23ccf28f-1a72-4216-8ead-e2b20c09e8bf.png)
 
 # Data Exploration Module
 Allows user to choose 1 or 2 metrics from a BehDEPOT-analyzed file and an associated hBehavior file to sort data by chosen behavior and generates a report comparing the behavior subset to the complete dataset based on the selected Metrics.
