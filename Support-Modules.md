@@ -92,7 +92,8 @@ Allows user to choose a behavior classifier, 1-2 classifier parameters (i.e. thr
 3) Select an 'hB' human annotations file associated with the previously chosen 'analyzed' folder.
 4) Select a behavior to optimize (from the hB file).
 5) Select a classifier to use for optimization.
-6-7) You will be prompted to select 2 parameters to use for optimization. Other parameters can be tested using iterative rounds of optimization.
+6) Select a parameter to use for optimization. Other parameters can be tested using iterative rounds of optimization.
+7) Repeat step 6.
 8) Input a list of values for each parameter to test (can be any number of values; list can be comma or space separated).
 9) Results will be saved in the same folder as the input data.
 
@@ -119,7 +120,8 @@ Allows user to choose 1 or 2 metrics from a BehDEPOT-analyzed file and an associ
 1) Select the 'Data Exploration' button from the BehaviorDEPOT GUI.
 2) Select a BehaviorDEPOT 'analyzed' folder to use for exploration.
 3) Select an 'hB' human annotations file associated with the previously chosen 'analyzed' folder.
-4-5) Select metrics to test (e.g. head angle, tail velocity, distance between 2 tracked points, etc.).
+4) Select metric to test (e.g. head angle, tail velocity, distance between 2 tracked points, etc.).
+5) Repeat step 4.
 6) Select behavior to examine (from 'hB' file).
 
 ## Outputs
