@@ -13,7 +13,7 @@
 Allows user to make comparisons and visualizations of behavior annotations from multiple users using an averaged-rater projection or a chosen rater as a reference; includes useful visualizations and the ability to output a report of errors between each user and the reference dataset.
 
 ## Inputs
-- The IR Module is designed input a folder containing 'hB' files and (optionally) BehaviorDEPOT 'analyzed' folders.
+- The IR Module is designed to input a folder containing 'hB' files and (optionally) BehaviorDEPOT 'analyzed' folders.
 - All files for analysis must be placed within a single directory
 
 ## Usage
@@ -27,49 +27,68 @@ Allows user to make comparisons and visualizations of behavior annotations from 
 8) Select behavior to analyze from pop-up menu
 9) Results will save in the same directory as the rater data.
 
-### Outputs
-#### Percent Agreement Plot
+## Outputs
+### Percent Agreement Plot
 - This plot shows the percent agreement for all raters over the session analyzed. Values range from 0-1 (i.e. 0-100%).
 - Agreement scores are only shown for behavior-labeled frames. Non-behavior frames that are in agreement by all raters will be display as 0.  
 ![IR_PercentAgreement](https://user-images.githubusercontent.com/25350601/156060420-178c7146-e997-4598-af64-71d4d900ad72.png)
 
-#### Disagreement Plot
+### Disagreement Plot
 - This plot shows the disagreement between raters by individual rater. The value given per rater for any frame is the number of other raters who disagreed at that frame.  
 ![IR_Disagreement](https://user-images.githubusercontent.com/25350601/156060450-aa3275ef-4f69-40b7-9251-76f7dd4f32f3.png)
 
-#### Percent Overlap Plot
+### Percent Overlap Plot
 - This plot shows the percent overlap between each pair of raters.  
 ![IR_PercentOverlap](https://user-images.githubusercontent.com/25350601/156060517-b33deda3-325c-41e4-b6cc-27c49549b615.png)
 
-#### Performance Plot
+### Performance Plot
 - This plot shows the precision, recall, f1 score, and specificity.  
 ![IR_Performance](https://user-images.githubusercontent.com/25350601/156061183-27f2f4ab-f9ed-4a07-9328-c6cc05768e20.png)
 
-#### Error Tables
+### Error Tables
 - This is a folder containing text files for each rater. In each file, the index start and stop values are reported for all errors found between the reference data and individual rater, organized by length of error span. Additionally, the length of each error 'bout' and the type of error are reported.
 - Error types: false positive (FP) or false negative (FN)  
 ![image](https://user-images.githubusercontent.com/25350601/156061735-609ecdc9-432e-4b2b-91e6-97c8a46d91b2.png)
 
-#### IR_Results.mat
+### IR_Results.mat
 - Structure containing all data displayed in plots.  
 ![ir_results_struct_interior](https://user-images.githubusercontent.com/25350601/156062310-3fc4504d-6b3a-4830-915f-0f637f7a5d83.png)
 ![ir_results_freezing_struct_interior](https://user-images.githubusercontent.com/25350601/156062320-642d53bf-11a4-4662-8df4-ff1d81d89d09.png)
 
 # Validation Module
 Allows user to choose a batch of BehDEPOT-analyzed files (with associated hBehavior files) and quickly generate performance statistics and visualizations for each video and average statistics for the entire set.
+## Inputs
+- The Validation Module is designed to input either:
+    A) A directory containing a BehaviorDEPOT 'analyzed' folder and an associated 'hB' file.
+    B) A directory containing folders with 'analyzed' and 'hB' files, with one set of files per folder.
 
 ## Usage
-- Can run in single or batch mode based on the input provided to it
-- When run, prompts user to select:
-- SINGLE: a directory containing 1 BehaviorDEPOT output folder and 1 associated hB file.
-- BATCH: a directory containing other directories in the format for single mode described above.
+1) Select the 'Classifier Validation' button from the BehaviorDEPOT GUI.
+2) Select a directory with data to validate (either a directory with data [single] or a directory of directories with data [batch]).
+3) Select the behavior to validate.
+4) Results will be saved in the same directory as the input data.
+
+## Outputs
+### Average Performance
+- Plot of average performance values across all sessions in validation set.  
+![AvgPerformance](https://user-images.githubusercontent.com/25350601/156063939-e61b608a-7da6-4598-83ca-d7a974ea9c21.jpg)
+
+### Performance by Video
+- Plot of performance values for individual videos in the validation set.  
+![PerformanceByVideo](https://user-images.githubusercontent.com/25350601/156063949-83d3fedb-ccef-4ebb-ba52-a9f898dcca90.jpg)
+
+### VResults.mat
+- Structure containing all data displayed in plots.  
+![vresults_struct_interior](https://user-images.githubusercontent.com/25350601/156063977-7e7abaa0-5dcc-418b-b612-73a9d061ae05.png)
 
 # Classifier Optimization Module
 Allows user to choose a behavior classifier, 1-2 classifier parameters (i.e. thresholds), a range of test values, and a human annotation file to quickly examine effects of chosen values on classifier performance (reporting F1 score and ROC-based AUC values for range of tested parameters)
-
+## Inputs
 ## Usage
+## Outputs
 
 # Data Exploration Module
 Allows user to choose 1 or 2 metrics from a BehDEPOT-analyzed file and an associated hBehavior file to sort data by chosen behavior and generates a report comparing the behavior subset to the complete dataset based on the selected Metrics.
-
+## Inputs
 ## Usage
+## Outputs
