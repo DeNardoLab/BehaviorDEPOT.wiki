@@ -52,15 +52,15 @@ Allows user to make comparisons and visualizations of behavior annotations from 
 
 ### IR_Results.mat
 - Structure containing all data displayed in plots.  
-![ir_results_struct_interior](https://user-images.githubusercontent.com/25350601/156062310-3fc4504d-6b3a-4830-915f-0f637f7a5d83.png)
+![ir_results_struct_interior](https://user-images.githubusercontent.com/25350601/156062310-3fc4504d-6b3a-4830-915f-0f637f7a5d83.png)  
 ![ir_results_freezing_struct_interior](https://user-images.githubusercontent.com/25350601/156062320-642d53bf-11a4-4662-8df4-ff1d81d89d09.png)
 
 # Validation Module
 Allows user to choose a batch of BehDEPOT-analyzed files (with associated hBehavior files) and quickly generate performance statistics and visualizations for each video and average statistics for the entire set.
 ## Inputs
 - The Validation Module is designed to input either:
-    A) A directory containing a BehaviorDEPOT 'analyzed' folder and an associated 'hB' file.
-    B) A directory containing folders with 'analyzed' and 'hB' files, with one set of files per folder.
+    - A) A directory containing a BehaviorDEPOT 'analyzed' folder and an associated 'hB' file.
+    - B) A directory containing folders with 'analyzed' and 'hB' files, with one set of files per folder.
 
 ## Usage
 1) Select the 'Classifier Validation' button from the BehaviorDEPOT GUI.
