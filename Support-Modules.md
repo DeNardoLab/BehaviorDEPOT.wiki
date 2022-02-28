@@ -1,5 +1,4 @@
 ## Support Module Inputs
-
 - All of the support modules (except the Inter-Rater Module) require the same type of input files to function.
 - The Validation, Optimization, and Exploration Modules require:
     - Human annotation labels (in the form of an 'hB' file)
@@ -31,28 +30,28 @@ Allows user to make comparisons and visualizations of behavior annotations from 
 ### Outputs
 #### Percent Agreement Plot
 - This plot shows the percent agreement for all raters over the session analyzed. Values range from 0-1 (i.e. 0-100%).
-- Agreement scores are only shown for behavior-labeled frames. Non-behavior frames that are in agreement by all raters will be display as 0.
+- Agreement scores are only shown for behavior-labeled frames. Non-behavior frames that are in agreement by all raters will be display as 0.  
 ![IR_PercentAgreement](https://user-images.githubusercontent.com/25350601/156060420-178c7146-e997-4598-af64-71d4d900ad72.png)
 
 #### Disagreement Plot
-- This plot shows the disagreement between raters by individual rater. The value given per rater for any frame is the number of other raters who disagreed at that frame.
+- This plot shows the disagreement between raters by individual rater. The value given per rater for any frame is the number of other raters who disagreed at that frame.  
 ![IR_Disagreement](https://user-images.githubusercontent.com/25350601/156060450-aa3275ef-4f69-40b7-9251-76f7dd4f32f3.png)
 
 #### Percent Overlap Plot
-- This plot shows the percent overlap between each pair of raters.
+- This plot shows the percent overlap between each pair of raters.  
 ![IR_PercentOverlap](https://user-images.githubusercontent.com/25350601/156060517-b33deda3-325c-41e4-b6cc-27c49549b615.png)
 
 #### Performance Plot
-- This plot shows the precision, recall, f1 score, and specificity
+- This plot shows the precision, recall, f1 score, and specificity.  
 ![IR_Performance](https://user-images.githubusercontent.com/25350601/156061183-27f2f4ab-f9ed-4a07-9328-c6cc05768e20.png)
 
 #### Error Tables
 - This is a folder containing text files for each rater. In each file, the index start and stop values are reported for all errors found between the reference data and individual rater, organized by length of error span. Additionally, the length of each error 'bout' and the type of error are reported.
-- Error types: false positive (FP) or false negative (FN)
+- Error types: false positive (FP) or false negative (FN)  
 ![image](https://user-images.githubusercontent.com/25350601/156061735-609ecdc9-432e-4b2b-91e6-97c8a46d91b2.png)
 
 #### IR_Results.mat
-- Structure containing all data displayed in plots
+- Structure containing all data displayed in plots.  
 ![ir_results_struct_interior](https://user-images.githubusercontent.com/25350601/156062310-3fc4504d-6b3a-4830-915f-0f637f7a5d83.png)
 ![ir_results_freezing_struct_interior](https://user-images.githubusercontent.com/25350601/156062320-642d53bf-11a4-4662-8df4-ff1d81d89d09.png)
 
