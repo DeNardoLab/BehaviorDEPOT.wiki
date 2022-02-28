@@ -1,6 +1,6 @@
-# Data Structures
-
-## Behavior
+# Analysis Module Outputs
+## Data Structures
+### Behavior
 - Behavior.mat - struct containing all behaviors analyzed. Within each behavior struct:
     - Bouts: start and stop frames of each behavior bout
     - Count: number of behavior bouts
@@ -10,7 +10,13 @@
     - Spatial: information about each behavior in custom ROIs, if selected
     - Temporal: information about each behavior with respect to user-provided cue file
 
-## Metrics
+#### Special Classifiers
+- Some classifiers do not output in the above format and instead report analysis specific to each classifier
+- The most common example is for behavior recorded in special arenas, such as the Elevated Plus Maze or Open Field Test
+- These classifiers output a results table, containing information relevant to the classifier (e.g. time spent/number entries in open/closed arms of EPM) 
+- Additionally, these classifiers report bout-wise and vectorized information about time spent in classifier ROIs
+
+### Metrics
 - Metrics.mat - a struct containing information about speed, movement, and velocity of the tracked parts
     - Diff: contains the location differential across frames for various points
     - Velocity: the velocity at each frame
@@ -20,11 +26,19 @@
     - Movement:  movement speed in cm/sec
     - DistanceTraveled: total distance traveled in cm
 
-## Params
+### Params
+- Params.mat - a struct containing information about parameters used during analysis
+    - [BehaviorName]: contains specific parameter values used for each classifier run in the Analysis Module
+    - Video: contains information about the video (video name, total frames, fps, etc.)
+    - Cutoff Threshold: threshold value for throwing away low quality tracking data (to be replaced via interpolation)
+    - Hampel: whether or not hampel filter was applied
+    - Smoothing: parameters used for smoothing
+    - px2cm: distance calibration value in pixels/centimeter
+    - Other miscellaneous parameters (e.g. part names, batch session)
 
 ## Tracking
 - Tracking.mat - a struct containing the location of each tracked part
-    - The first layer of Tracking contains the original information from the tracking spreadsheet
+    - Raw: contains the original pose estimation data collected from the input file 
     - Smooth: contains the location of each tracked part after smoothing
 
 # Plots & Figures
