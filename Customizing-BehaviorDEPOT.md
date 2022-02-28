@@ -6,8 +6,8 @@ If you’re curious about any of the code, want to tweak it, or create your own 
 
 ### Classifier File Structure
 - BehaviorDEPOT classifiers consist of 2 MATLAB files:
-    - 1) classifier file
-    - 2) parameters file ('P' file)
+    - classifier file
+    - parameters file ('P' file)
 
 - A classifier is essentially an analysis script that can be applied to tracking labels or metric calculations in order to label a behavior.
 - For example, our freezing classifier uses a combination of a low linear velocity and low angular velocity to pick freezing frames.
