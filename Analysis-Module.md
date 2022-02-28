@@ -88,4 +88,4 @@ The required input structure for batch processing:
     - Parent folder 1 (Containing exclusively a single, matching pair of spreadsheet and video files)  
     - Parent folder 2 (same as above)  
     - Parent folder n (same as above)  
-        **A single event file can also be included, and must be indicated with ‘cue’ in the filename (eg myevents_cue.csv)**  
+**A single event file can also be included, and must be indicated with ‘cue’ in the filename (eg myevents_cue.csv)**  
