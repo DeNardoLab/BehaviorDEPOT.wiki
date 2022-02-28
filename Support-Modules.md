@@ -1,8 +1,60 @@
+## Support Module Inputs
+
+- All of the support modules (except the Inter-Rater Module) require the same type of input files to function.
+- The Validation, Optimization, and Exploration Modules require:
+    - Human annotation labels (in the form of an 'hB' file)
+    - BehaviorDEPOT output folder (saved as '_analyzed' in the data directory)
+- The Inter-Rater Module requires:
+    - One or more human annotation files ('hB')
+    - BehaviorDEPOT labels can optionally be added to the folder
+    - To avoid errors, it is recommended that you place rater files together in a separate folder for analysis
+- The Validation Module can optionally be run on batches of files; to use batch analysis place folders with paired 'hB' files and 'analyzed' folders into a new folder; select the folder containing the individual data folders when launching the module. 
 
 # Inter-Rater Module
 Allows user to make comparisons and visualizations of behavior annotations from multiple users using an averaged-rater projection or a chosen rater as a reference; includes useful visualizations and the ability to output a report of errors between each user and the reference dataset.
 
+## Inputs
+- The IR Module is designed input a folder containing 'hB' files and (optionally) BehaviorDEPOT 'analyzed' folders.
+- All files for analysis must be placed within a single directory
+
 ## Usage
+1) Select the 'Inter-Rater' button from the BehaviorDEPOT GUI.
+2) From the pop-up menu, select all plots you want to generate.
+3) If you want to exclude a rater file from analysis, check 'Restrict analysis to subset of rater files' in the pop-up menu.
+4) Click 'Start'.
+5) Select the directory containing the rater files to analyze.
+6) Assign names to each rater file.
+7) Select rater to use as reference (including the option to select the average of all raters).
+8) Select behavior to analyze from pop-up menu
+9) Results will save in the same directory as the rater data.
+
+### Outputs
+#### Percent Agreement Plot
+- This plot shows the percent agreement for all raters over the session analyzed. Values range from 0-1 (i.e. 0-100%).
+- Agreement scores are only shown for behavior-labeled frames. Non-behavior frames that are in agreement by all raters will be display as 0.
+![IR_PercentAgreement](https://user-images.githubusercontent.com/25350601/156060420-178c7146-e997-4598-af64-71d4d900ad72.png)
+
+#### Disagreement Plot
+- This plot shows the disagreement between raters by individual rater. The value given per rater for any frame is the number of other raters who disagreed at that frame.
+![IR_Disagreement](https://user-images.githubusercontent.com/25350601/156060450-aa3275ef-4f69-40b7-9251-76f7dd4f32f3.png)
+
+#### Percent Overlap Plot
+- This plot shows the percent overlap between each pair of raters.
+![IR_PercentOverlap](https://user-images.githubusercontent.com/25350601/156060517-b33deda3-325c-41e4-b6cc-27c49549b615.png)
+
+#### Performance Plot
+- This plot shows the precision, recall, f1 score, and specificity
+![IR_Performance](https://user-images.githubusercontent.com/25350601/156061183-27f2f4ab-f9ed-4a07-9328-c6cc05768e20.png)
+
+#### Error Tables
+- This is a folder containing text files for each rater. In each file, the index start and stop values are reported for all errors found between the reference data and individual rater, organized by length of error span. Additionally, the length of each error 'bout' and the type of error are reported.
+- Error types: false positive (FP) or false negative (FN)
+![image](https://user-images.githubusercontent.com/25350601/156061735-609ecdc9-432e-4b2b-91e6-97c8a46d91b2.png)
+
+#### IR_Results.mat
+- Structure containing all data displayed in plots
+![ir_results_struct_interior](https://user-images.githubusercontent.com/25350601/156062310-3fc4504d-6b3a-4830-915f-0f637f7a5d83.png)
+![ir_results_freezing_struct_interior](https://user-images.githubusercontent.com/25350601/156062320-642d53bf-11a4-4662-8df4-ff1d81d89d09.png)
 
 # Validation Module
 Allows user to choose a batch of BehDEPOT-analyzed files (with associated hBehavior files) and quickly generate performance statistics and visualizations for each video and average statistics for the entire set.
