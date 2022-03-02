@@ -48,5 +48,6 @@
 
 ## Behavior Plots
 - These plots show the results of applied behavior classifiers throughout the session.
-![Behavior Bouts](https://user-images.githubusercontent.com/25350601/156272099-baed5f25-c9e7-4dbf-88ec-83c29e5da4d9.jpg)
+![Behavior Bouts](https://user-images.githubusercontent.com/25350601/156280236-d1dd7889-5f33-47c3-9f68-0a9e287c8543.jpg)
+
 
