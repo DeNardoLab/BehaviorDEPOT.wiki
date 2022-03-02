@@ -13,7 +13,7 @@
 - Some classifiers do not output in the above format and instead report analysis specific to each classifier
 - The most common example is for behavior recorded in special arenas, such as the Elevated Plus Maze or Open Field Test
 - These classifiers output a results table, containing information relevant to the classifier (e.g. time spent/number entries in open/closed arms of EPM) 
-- Additionally, these classifiers report bout-wise and vectorized information about time spent in classifier ROIs
+- Additionally, these classifiers report bout-wise and vectorized information about time spent in classifier ROIs  
 
 ### Metrics.mat - a struct containing information about speed, movement, and velocity of the tracked parts
     - Diff: contains the location differential across frames for various points
