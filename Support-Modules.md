@@ -117,12 +117,16 @@ Allows user to choose 1 or 2 metrics from a BehDEPOT-analyzed file and an associ
 - The Exploration Module is designed to input a BehaviorDEPOT 'analyzed' folder and an associated 'hB' human labels file.
 
 ## Usage
+### Focused Exploration Mode
 1) Select the 'Data Exploration' button from the BehaviorDEPOT GUI.
 2) Select a BehaviorDEPOT 'analyzed' folder to use for exploration.
 3) Select an 'hB' human annotations file associated with the previously chosen 'analyzed' folder.
 4) Select metric to test (e.g. head angle, tail velocity, distance between 2 tracked points, etc.).
 5) Repeat step 4.
 6) Select behavior to examine (from 'hB' file).
+
+### Broad Exploration Mode
+
 
 ## Outputs
 ### Behavior Histograms
