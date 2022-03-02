@@ -40,12 +40,13 @@
 # Plots & Figures
 ## Spatiotemporal Maps
 - Spatiotemporal maps plot the trajectory of the subject from the beginning to end of the analyzed session. Color data shows the progression of time.
-[Image example]
+![Trajectory Map](https://user-images.githubusercontent.com/25350601/156280057-a4e711ba-2458-4a2c-a070-45925cb23f8a.jpg)
 
 ## Spatiotemporal Maps with Behavior
-- These maps include spatiotemporal trajectory with additional symbols representing locations of tracked behaviors.
-[Image example]
+- These maps include spatiotemporal trajectory with additional symbols representing locations of tracked behaviors.  
+![Freezing Map](https://user-images.githubusercontent.com/25350601/156272072-b14bed60-e810-45d8-8693-9d6f6e572469.jpg)
 
 ## Behavior Plots
 - These plots show the results of applied behavior classifiers throughout the session.
-[Image example]
+![Behavior Bouts](https://user-images.githubusercontent.com/25350601/156272099-baed5f25-c9e7-4dbf-88ec-83c29e5da4d9.jpg)
+
