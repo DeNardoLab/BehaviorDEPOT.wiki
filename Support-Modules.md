@@ -113,27 +113,25 @@ Allows user to choose a behavior classifier, 1-2 classifier parameters (i.e. thr
 # Data Exploration Module
 Allows user to choose 1 or 2 metrics from a BehDEPOT-analyzed file and an associated hBehavior file to sort data by chosen behavior and generates a report comparing the behavior subset to the complete dataset based on the selected metrics.
 
+# Focused Exploration Mode
 ## Inputs
 - The Exploration Module is designed to input a BehaviorDEPOT 'analyzed' folder and an associated 'hB' human labels file.
 
 ## Usage
-### Focused Exploration Mode
 1) Select the 'Data Exploration' button from the BehaviorDEPOT GUI.
 2) Select a BehaviorDEPOT 'analyzed' folder to use for exploration.
 3) Select an 'hB' human annotations file associated with the previously chosen 'analyzed' folder.
-4) Select metric to test (e.g. head angle, tail velocity, distance between 2 tracked points, etc.).
-5) Repeat step 4.
-6) Select behavior to examine (from 'hB' file).
-
-### Broad Exploration Mode
-
+4) Select 'Focused' mode from the pop-up menu.
+5) Select metric to test (e.g. head angle, tail velocity, distance between 2 tracked points, etc.).
+6) Repeat step 4.
+7) Select behavior to examine (from 'hB' file).
+8) Results will be saved in the same directory as the input data.
 
 ## Outputs
 ### Behavior Histograms
 - These plots show the histograms of select metrics with labels for behavior and non-behavior frames.
 - These plots are useful for visualizing how well different metrics split apart the data based on behavior labels and allows visual identification of likely threshold values.  
 ![Behavior_Histograms](https://user-images.githubusercontent.com/25350601/156069752-3f286511-3c38-4728-8a4b-49ee0af28983.jpg)
-
 
 ### Z-Score Boxplots
 - These boxplots display the distribution of values within each metric for behavior and non-behavior labeled frames.
@@ -152,3 +150,23 @@ Allows user to choose 1 or 2 metrics from a BehDEPOT-analyzed file and an associ
 
 ### Results.txt
 - Text file containing information about sample means, standard deviations, and Mahalanobis distances for behavior/non-behavior samples per metric selected. 
+
+# Broad Exploration Mode
+## Inputs
+- The Exploration Module is designed to input a BehaviorDEPOT 'analyzed' folder and an associated 'hB' human labels file.
+
+## Usage
+1) Select the 'Data Exploration' button from the BehaviorDEPOT GUI.
+2) Select a BehaviorDEPOT 'analyzed' folder to use for exploration.
+3) Select an 'hB' human annotations file associated with the previously chosen 'analyzed' folder.
+4) Select 'Broad' mode from the pop-up menu.
+5) Select behavior to examine (from 'hB' file).
+6) (Optional) Remove metrics from model as desired.
+7) Results will be saved in the same directory as the input data.
+
+## Outputs
+### GLM Model
+- Model for predicting behavior generated using metrics as predictors.
+
+### Ranked List
+- Ranked list of potential predictors for user-defined behavior.
