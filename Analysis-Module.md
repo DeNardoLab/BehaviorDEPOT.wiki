@@ -21,7 +21,7 @@ Video formats currently supported are MP4 and AVI.
 
 ## Using the BehaviorDEPOT GUI
 
-[Image of GUI]
+![gui_image_v1_1](https://user-images.githubusercontent.com/25350601/156653365-b79da961-b4a5-4648-a30c-6e502ab4297d.png)  
 
 The BehaviorDEPOT GUI allows you to select classifiers to use, customize smoothing options, add spatial/temporal filters, and run single or batch analysis sessions with various plotting options. The GUI also gives easy access to BehaviorDEPOT's support functions including:
 
