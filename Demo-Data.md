@@ -39,3 +39,8 @@ BehaviorDEPOT comes with demo data that can be used to test installation and pre
 ## Demo 6
 - This demo is a clip of a mouse in an open field performing a novel object investigation.
 - This clip is meant to demo the 'calculateNovelObject' classifier.
+
+## Demo 7
+- This demo is meant to demonstrate usage of the Inter-Rater Module.
+- This demo consists of hB files collected from different 4 different raters.
+- Download the demo folder and run the IR Module on it to use.
