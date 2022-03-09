@@ -73,6 +73,22 @@ This page contains the various definitions and formulas used in the BehaviorDEPO
 - Represents total distance traveled per frame based on central point on body
 - Units: cm
 
+# Data Processing Formulas
+## Hampel Correction
+- A hampel correction is applied to the data to detect outliers.
+
+## Pose-Estimation Smoothing
+- Raw pose-estimation data is smoothed using the 'smooth' function in Matlab, which offers the choice of multiple algorithms for smoothing.
+- The default method of smoothing is 'LOWESS', described below.
+- Smoothing methods can be changed from the GUI.
+ 
+### LOWESS Smoothing
+### Other Smoothing Methods
+
+## Behavior Label Smoothing
+- A convolution algorithm is applied to raw behavior labels to remove mislabeling due to minor tracking errors.
+
+
 # Performance Measures
 - These definitions describe the performance calculations made when using the BehaviorDEPOT support modules.
 - Performance calculations are used in the Validation, Optimization, & Inter-Rater Modules. 
