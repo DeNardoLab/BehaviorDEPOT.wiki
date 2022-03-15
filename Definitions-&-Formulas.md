@@ -70,27 +70,56 @@ This page contains the various definitions and formulas used in the BehaviorDEPO
 # Data Processing Formulas
 ## Hampel Correction
 - A hampel correction is applied to the data to detect outliers.
+- For more info see:
+1) Hampel, F. R. The Influence Curve and its Role in Robust Estimation. J. Am. Stat. Assoc. 69, 383–393 (1974)
+2) [MATLAB 'hampel' documentation](https://www.mathworks.com/help/signal/ref/hampel.html)
 
 ## Pose-Estimation Smoothing
-- Raw pose-estimation data is smoothed using the 'smooth' function in Matlab, which offers the choice of multiple algorithms for smoothing.
+- Raw pose-estimation data is smoothed using the 'smooth' function from the MATLAB Curve Fitting Toolbox, which offers the choice of multiple algorithms for smoothing.
 - The default method of smoothing is 'LOWESS', described below.
 - Smoothing methods can be changed from the GUI.
+- See [MATLAB 'smooth' documentation](https://www.mathworks.com/help/curvefit/smooth.html) for more information on the smoothing algorithm.
  
 ### LOWESS Smoothing
+- LOWESS = Local regression using weighted linear least squares and a 1st degree polynomial model.
+- The algorithm fits a local regression model to smooth data across the 'span' specified in the smoothing parameters.
+- This method provides high-quality smoothing but can be slow on longer videos.
+- For more information see:
+1) Cleveland, W. S. LOWESS: A Program for Smoothing Scatterplots by Robust Locally Weighted Regression. Am. Stat. 35, 54 (1981)
+
 ### Other Smoothing Methods
+- For more info on alternative methods, see [MATLAB 'smooth' method options](https://www.mathworks.com/help/curvefit/smooth.html?s_tid=doc_ta#mw_ad6b65fd-4dac-46c4-a649-a7a0b301eb80)
 
 ## Behavior Label Smoothing
 - A convolution algorithm is applied to raw behavior labels to remove mislabeling due to minor tracking errors.
-
+- The algorithm applies a vector of length 'windowWidth' to raw behavior labels, scoring each frame based on the number of positive labels when the vector is centered on the frame.
+- The result is a vector that scores each frame based on the density of behavior labels around it.
+- This vector is then thresholded using 'countThreshold' to produce final binary labels, represented as 1 (behavior+) or 0 (behavior-).
+- Typically, a good 'windowWidth' is the approximate number of frames of the smallest behavior bout you wish to capture (e.g. windowWidth = 30 for 1 sec bout @ 30fps)
+- Typically, a good 'countThreshold' is approximately 1/3 of your windowWidth.
+- These values can be tested using the Optimization Module.
 
 # Performance Measures
 - These definitions describe the performance calculations made when using the BehaviorDEPOT support modules.
 - Performance calculations are used in the Validation, Optimization, & Inter-Rater Modules. 
+- The following abbreviations apply to performance formulas:
+1) TP = true positive frames
+2) TN = true negative frames
+3) FP = false positive frames
+4) FN = false negative frames
 
 ### Precision
+- Quantifies the positive predictive value of the classifier against the tendency to produce **false positive** errors.
+- Equal to **TP / (TP + FP)**
 
 ### Recall
+- Quantifies the positive predictive value of the classifier against the tendency to produce **false negative** errors.
+- Equal to **TP / (TP + FN)**
 
 ### F1 Score
+- Quantifies overall classifier performance.
+- Equal to **(2 * precision * recall) / (precision + recall)**
 
 ### Specificity
+- Quantifies the classifier's ability to accurately label true negatives; helps ensure classifier is only labeling a single behavior.
+- Equal to **TN / (TN + FP)**
