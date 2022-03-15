@@ -42,11 +42,14 @@ If you’re curious about any of the code, want to tweak it, or create your own 
 
 ## How to Add New Metrics Calculations
 - Metrics are calculated in the script: calculateMetrics.m
-- New metrics can be added to the script--simply add your calculation and save it to the Metrics structure (e.g. Metrics.(new_metric) = new_metric;)
+- New metrics can be added to the script at any point beneath METRIC CALCULATIONS (line 70)
+- calculateMetrics.m uses a MATLAB structure called 'tempTracking' when calculating metrics; this structure contains info in the same format as the Tracking.mat output from the main Analysis Module (see ['Outputs'](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Outputs))
+- When using tempTracking, access the data directly without using 'Raw' or 'Smooth' (e.g. tempTracking.Nose)
+- Add your calculation and save it to the Metrics structure (e.g. Metrics.(new_metric) = new_metric;)
 
 ## Adding Custom Classifiers
 - New classifiers can easily to installed into BehaviorDEPOT.
-- Simply add the classifier file and associated 'P' file to the 'classifiers' folder (accessible from the GUI).
+- Simply add the classifier file and associated 'P' file to the 'classifiers' folder (accessible from the GUI or app files).
 - Ensure 'P' is named 'P_[classifier name]' where [classifier name] is the full filename of the classifier file.
 
 ## Editing the BehaviorDEPOT App
