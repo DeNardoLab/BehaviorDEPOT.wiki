@@ -3,22 +3,22 @@ This page contains the various definitions and formulas used in the BehaviorDEPO
 # Keypoint Definitions
 - The following definitions are for body parts that are derived from tracked keypoints.
 
-### Tracking.BetwEars = mean(Left Ear + Right Ear)
+## Tracking.BetwEars = mean(Left Ear + Right Ear)
 
-### Tracking.BetwLegs = mean(Left Leg + Right Leg)
+## Tracking.BetwLegs = mean(Left Leg + Right Leg)
 
-### Tracking.Head = mean(Nose + Left Ear + Right Ear)
+## Tracking.Head = mean(Nose + Left Ear + Right Ear)
 
-### Tracking.Head_Implant = mean(Implant + Left Ear + Right Ear)
+## Tracking.Head_Implant = mean(Implant + Left Ear + Right Ear)
 
-### Tracking.MidBack
+## Tracking.MidBack
 - If legs are tracked: mean(BetwEars + BetwLegs)
 - Otherwise: mean(BetwEars + Tailbase)
 - If MidBack is tracked directly as a keypoint, then it will remain unchanged
 
-### Tracking.BetwShoulders = mean(Left Ear + Right Ear + MidBack)
+## Tracking.BetwShoulders = mean(Left Ear + Right Ear + MidBack)
 
-### Tracking.RearBack = mean(Left Leg + Right Leg + Tailbase)
+## Tracking.RearBack = mean(Left Leg + Right Leg + Tailbase)
 
 # Metric Definitions
 - These definitions describe the metrics calculated from the keypoint tracking info (i.e. DLC).
