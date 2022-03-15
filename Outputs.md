@@ -36,6 +36,7 @@
 ### Tracking.mat - a struct containing the location of each tracked part
     - Raw: contains the original pose estimation data collected from the input file 
     - Smooth: contains the location of each tracked part after smoothing
+    - Data are stored as matrix: Tracking.Smooth.(keypoint) = [x/y coordinate by frame number]
 
 # Plots & Figures
 ## Spatiotemporal Maps
