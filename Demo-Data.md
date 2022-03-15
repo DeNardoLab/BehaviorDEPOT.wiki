@@ -1,10 +1,10 @@
 BehaviorDEPOT comes with demo data that can be used to test installation and preview the main features.
 
 # How to Use Demo Data
-- Each demo file can be downloaded from the Github repository (in the 'demos' folder).
-- [Each demo contains a video file that can be found at this link](https://drive.google.com/drive/folders/1VNv9FuXyiI4xgt-RokcVvWk-1dBovuqO)
-- Demo files will also contain tracking files, saved as CSV
-- Additionally, each demo has a human annotations table and an hB file that was made from it.
+- Each demo file can be downloaded from the Github repository [(in the 'demo' folder).](https://github.com/DeNardoLab/BehaviorDEPOT/tree/main/demo)
+- Each demo contains a video file that can be found at [this link](https://drive.google.com/drive/folders/1VNv9FuXyiI4xgt-RokcVvWk-1dBovuqO).
+- Demo files will also contain tracking files, saved as CSV.
+- Demo files will contain hB files for demos 1,2, and 7.
 - Demo files will also contain cue files (saved as CSVs), where applicable.
 
 # Demo Data Descriptions
