@@ -16,3 +16,7 @@ Welcome to the BehaviorDEPOT wiki!
 - [Validation Module](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Support-Modules#validation-module)
 - [Optimization Module](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Support-Modules#classifier-optimization-module)
 - [Data Exploration Module](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Support-Modules#data-exploration-module)
+
+## Fear Conditioning Experiment Designer
+- [Information](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Fear-Conditioning-Experimental-Designer)
+- [Usage & Details](https://github.com/DeNardoLab/Fear-Conditioning-Experiment-Designer#readme)
