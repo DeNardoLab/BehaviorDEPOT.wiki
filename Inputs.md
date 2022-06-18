@@ -1,5 +1,5 @@
 # Data Requirements
-BehaviorDEPOT requires a video file and associated pose-estimation file for each session to be run.
+BehaviorDEPOT requires a video file and associated pose-estimation file for each session to be run. DeepLabCut is the default pose-estimation software for BehaviorDEPOT. v1.3 includes a conversion script for SLEAP and we are committed to providing support for new pose formats when requested by users.
 
 When performing batch analysis, BehaviorDEPOT accepts a single directory as input. Within the input directory, there should be folders for each session you want to analyze, each containing a video and a pose-estimation file.
 
@@ -9,6 +9,7 @@ When performing batch analysis, BehaviorDEPOT accepts a single directory as inpu
 
 ## Pose-estimation File
 - The default pose-estimation software for BehaviorDEPOT is DeepLabCut (https://github.com/DeepLabCut/DeepLabCut).
+- A conversion script allows compatibility with SLEAP (https://sleap.ai)
 - Accepted pose-estimation file formats include CSV and H5.
 
 ## Cue File (Optional)
