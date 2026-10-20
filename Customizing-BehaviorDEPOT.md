@@ -1,6 +1,8 @@
 # Customization
 BehaviorDEPOT is written to be flexible to enable users to generate custom classifiers for unique behaviors or arena situations. 
-If you’re curious about any of the code, want to tweak it, or create your own classifier, you can access the underlying scripts by simply right clicking on the app and navigating to where the app files are installed. To edit the GUI, you can open the BehaviorDEPOT.mlapp file in MATLAB’s ‘App Designer’.
+If you’re curious about any of the code, want to tweak it, or create your own classifier, first locate the MATLAB-managed toolbox installation folder through **Home > Add-Ons > Manage Add-Ons** and select BehaviorDEPOT. MATLAB determines this folder's physical path, which varies by operating system and user configuration. The installed toolbox includes the app and runtime code.
+
+For edits, clone or download the source repository rather than modifying the installed add-on. The editable v1.7 App Designer source is `BehaviorDEPOT_GUI_v1_7.mlapp`; open it in MATLAB App Designer to edit the GUI. Keep custom classifiers and experimental data in a separate project folder.
 
 ## How to Build a Classifier
 
@@ -43,12 +45,12 @@ If you’re curious about any of the code, want to tweak it, or create your own 
 ## How to Add New Metrics Calculations
 - Metrics are calculated in the script: calculateMetrics.m
 - New metrics can be added to the script at any point beneath METRIC CALCULATIONS (line 70)
-- calculateMetrics.m uses a MATLAB structure called 'tempTracking' when calculating metrics; this structure contains info in the same format as the Tracking.mat output from the main Analysis Module (see ['Outputs'](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Outputs))
+- calculateMetrics.m uses a MATLAB structure called 'tempTracking' when calculating metrics; this structure contains info in the same format as the Tracking.mat output from the main Analysis Module (see [Outputs](Outputs))
 - When using tempTracking, access the data directly without using 'Raw' or 'Smooth' (e.g. tempTracking.Nose)
 - Add your calculation and save it to the Metrics structure (e.g. Metrics.(new_metric) = new_metric;)
 
 ## Adding Custom Classifiers
-- New classifiers can easily to installed into BehaviorDEPOT.
+- New classifiers can easily be installed into BehaviorDEPOT.
 - Simply add the classifier file and associated 'P' file to the 'classifiers' folder (accessible from the GUI or app files).
 - Ensure 'P' is named 'P_[classifier name]' where [classifier name] is the full filename of the classifier file.
 

@@ -1,38 +1,42 @@
-# Data Requirements
-BehaviorDEPOT requires a video file and associated pose-estimation file for each session to be run. DeepLabCut is the default pose-estimation software for BehaviorDEPOT. v1.3 includes a conversion script for SLEAP and we are committed to providing support for new pose formats when requested by users.
+# Prepare Inputs
 
-When performing batch analysis, BehaviorDEPOT accepts a single directory as input. Within the input directory, there should be folders for each session you want to analyze, each containing a video and a pose-estimation file.
+Each analysis session needs one video and one pose-estimation file. Cue files
+and human annotations are optional.
 
-## Video Format
-- Formats currently supported: MP4 and AVI.  
-*Other formats can be added; please contact authors if you have a particular format you would like to have integrated.
+## Video and tracking files
 
-## Pose-estimation File
-- The default pose-estimation software for BehaviorDEPOT is DeepLabCut (https://github.com/DeepLabCut/DeepLabCut).
-- A conversion script allows compatibility with SLEAP (https://sleap.ai)
-- Accepted pose-estimation file formats include CSV and H5.
+| Input | Supported format | Notes |
+| --- | --- | --- |
+| Video | `.mp4`, `.avi` | Use the recording that corresponds to the tracking output. |
+| DeepLabCut tracking | `.csv`, `.h5` | Select the matching tracking type in the app. |
+| SLEAP tracking | Converted through the included import workflow | See the tracking-type options in the app. |
+| Cue events | `.csv`, `.xlsx` | Column 1 is the start frame; column 2 is the stop frame. |
 
-## Cue File (Optional)
-- Input for cue files is required to be a spreadsheet file (.csv, .xlsx), with each event as a row, the start frame in the first column, and the end frame in the second column.
+## Single-session layout
 
-# Converting Human Annotations to BehaviorDEPOT Format (hB)
-## Input Annotation Format
-- BehaviorDEPOT reads in frame-wise annotations of behavior for use in Support Modules.
-- The input format should be a table:
-    - Column 1 contains start frames for each behavior bout.
-    - Column 2 contains stop frames for each behavior bout.
-    - Column 3 contains behavior labels (e.g. Freezing, Grooming).
-    - Multiple behaviors may be contained within the same table.
-    - Table can be saved as a .MAT or .CSV file.
+Video and tracking files may be stored anywhere. During analysis, select the
+matching tracking file and video. The result folder is created next to the
+video as `<video-stem>_analyzed`.
 
-## Converting Annotations
-1) To convert annotations, open the BehaviorDEPOT GUI.
-2) Select the 'Convert Human Annotations' button on the right side of the GUI.
-3) Select the table file (.MAT or .CSV) that you wish to convert.
-4) Type in the total number of frames in the video.
-5) An 'hB' file will be saved in the same directory as the input table.
+![Example session files: video, tracking, optional cue, annotations, and the analyzed output folder](images/v1.7/pipeline_inputs.png)
 
-## Output Format
-- The annotations file will contain a single structure: hBehavior.
-- This structure contains bout-wise and vectorized representations of annotated data.
-- [See Behavior,mat documentation for more details.](https://github.com/DeNardoLab/BehaviorDEPOT/wiki/Outputs#behaviormat---struct-containing-all-behaviors-analyzed-within-each-behavior-struct)
+## Batch-session layout
+
+Select one batch root folder. Each immediate session folder must contain:
+
+![Valid batch root with two session folders](images/v1.7/batch-folder-layout.svg)
+
+BehaviorDEPOT expects exactly one `.mp4` or `.avi` video and one tracking file
+of the selected type per session folder. A cue CSV must contain `cue` in its
+filename. Remove unrelated candidate videos or tracking files before running;
+v1.7 stops and reports an ambiguity rather than choosing silently.
+
+## Human annotations (`hB`)
+
+Support Modules use frame-wise human annotations converted to an `hB` file.
+Prepare a CSV or MAT table with start frame in column 1, stop frame in column
+2, and behavior label in column 3. In the app, select **Convert Human
+Annotations**, choose the table, and enter the video frame count. The converted
+`hB` file is saved beside the source table.
+
+Next: [Run an analysis](Analysis-Module) or [use Support Modules](Support-Modules).

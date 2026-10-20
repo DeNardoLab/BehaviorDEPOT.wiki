@@ -8,4 +8,9 @@ We wanted a tool that seamlessly takes in output from DeepLabCut, smoothes out h
 
 ## Credits
 BehaviorDEPOT was developed by Chris Gabriel, Benita Jin, Zachary Zeidler, and Laura DeNardo. If you find this tool useful, please cite the work:
-{will be updated upon publication}
+
+Gabriel CJ, Zeidler Z, Jin B, Guo C, Goodpaster CM, Kashay AQ, Wu A, Delaney
+M, Cheung J, DiFazio LE, Sharpe MJ, Aharoni D, Wilke SA, DeNardo LA. 2022.
+BehaviorDEPOT is a simple, flexible tool for automated behavioral detection
+based on markerless pose tracking. *eLife* 11:e74314.
+https://doi.org/10.7554/eLife.74314

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">Valid BehaviorDEPOT batch folder layout</title>
+  <desc id="desc">A batch root contains two session folders. Each session has one video and one tracking file. The first also has an optional cue file.</desc>
+  <style>
+    .title { font: 700 30px Arial, sans-serif; fill: #18212f; }
+    .label { font: 700 19px Arial, sans-serif; fill: #18212f; }
+    .text { font: 17px Consolas, monospace; fill: #243244; }
+    .note { font: 16px Arial, sans-serif; fill: #52606d; }
+    .box { fill: #f8fafc; stroke: #94a3b8; stroke-width: 2; }
+    .folder { fill: #e0efff; stroke: #3776c6; stroke-width: 2; }
+    .file { fill: #ffffff; stroke: #aab8c7; stroke-width: 1.5; }
+    .optional { fill: #fef3c7; stroke: #d97706; stroke-width: 1.5; }
+    .line { stroke: #64748b; stroke-width: 2; fill: none; }
+  </style>
+  <rect width="1200" height="660" fill="#ffffff"/>
+  <text x="600" y="48" text-anchor="middle" class="title">Valid batch-session folder layout</text>
+  <rect x="430" y="82" width="340" height="70" rx="10" class="folder"/>
+  <text x="600" y="125" text-anchor="middle" class="label">batch-root/</text>
+  <path d="M600 152 V192 M245 192 H955 M245 192 V222 M955 192 V222" class="line"/>
+  <rect x="75" y="222" width="340" height="360" rx="12" class="box"/>
+  <rect x="785" y="222" width="340" height="300" rx="12" class="box"/>
+  <rect x="105" y="248" width="280" height="54" rx="8" class="folder"/>
+  <text x="245" y="282" text-anchor="middle" class="label">session-01/</text>
+  <rect x="815" y="248" width="280" height="54" rx="8" class="folder"/>
+  <text x="955" y="282" text-anchor="middle" class="label">session-02/</text>
+  <rect x="105" y="325" width="280" height="52" rx="6" class="file"/>
+  <text x="245" y="357" text-anchor="middle" class="text">session-01.mp4</text>
+  <rect x="105" y="395" width="280" height="52" rx="6" class="file"/>
+  <text x="245" y="427" text-anchor="middle" class="text">session-01_tracking.csv</text>
+  <rect x="105" y="465" width="280" height="52" rx="6" class="optional"/>
+  <text x="245" y="497" text-anchor="middle" class="text">session-01_cue.csv</text>
+  <text x="245" y="550" text-anchor="middle" class="note">optional cue file</text>
+  <rect x="815" y="325" width="280" height="52" rx="6" class="file"/>
+  <text x="955" y="357" text-anchor="middle" class="text">session-02.avi</text>
+  <rect x="815" y="395" width="280" height="52" rx="6" class="file"/>
+  <text x="955" y="427" text-anchor="middle" class="text">session-02_tracking.csv</text>
+  <text x="600" y="630" text-anchor="middle" class="note">Each immediate session folder must contain exactly one supported video and one tracking file of the selected type.</text>
+</svg>
