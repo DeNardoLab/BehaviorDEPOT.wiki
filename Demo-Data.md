@@ -7,12 +7,32 @@ BehaviorDEPOT comes with demo data that can be used to test installation and pre
 - Demo files will contain hB files for demos 1,2, and 7.
 - Demo files will also contain cue files (saved as CSVs), where applicable.
 
+## Run a demo analysis
+
+1. Install BehaviorDEPOT, then download one demo folder and its matching video
+   from the archive.
+2. Place the video and tracking CSV in the same working folder. To use a
+   Support Module instead, place the included analyzed folder beside its
+   associated `hB` file.
+3. In the app, select the relevant classifier, configure the indicated
+   calibration and optional filters below, then start a single-session
+   analysis.
+4. Register the tracked parts when prompted. If a demo uses a custom ROI,
+   draw and name it as indicated below.
+
+See [Prepare Inputs](Inputs), the [Analysis Module](Analysis-Module), and
+[Support Modules](Support-Modules) for detailed workflow guidance.
+
 # Demo Data Descriptions
 ## Demo 1
 - This demo is a clip of a mouse in a basic fear conditioning chamber.
 - Meant to demo the Analysis Module and the velocity freezing classifier.
 - Recorded at 50fps on high-resolution camera.
 - Features 8 point tracking (Nose, L.Ear, R.Ear, MidBack, L.Leg, R.Leg, Tailbase, Tail).
+- Use a distance calibration of **32 pixels/cm**.
+- For the velocity freezing classifier, start with the default settings:
+  minimum duration 0.9 s, velocity threshold 0.59, angle threshold 15, and
+  jitter 1.
 
 ## Demo 2
 - This demo is a clip of a mouse performing a platform-mediated avoidance task.
@@ -20,7 +40,10 @@ BehaviorDEPOT comes with demo data that can be used to test installation and pre
 - Recorded at 30fps on a basic webcam.
 - Features 9 point tracking (Implant, Nose, L.Ear, R.Ear, MidBack, L.Leg, R.Leg, Tailbase, Tail).
 - Includes a cue file (CSV) with time-locked counts of tone periods.
-- Select at least 1 custom ROI (platform) and 1 temporal filter (cue file --> tone).
+- Use a distance calibration of **23 pixels/cm**.
+- Select one custom ROI, name it **Platform**, and draw it around the platform.
+- Enable the frame-locked event filter, select the included cue CSV, and name
+  the event **Tone** when prompted.
 
 ## Demo 3
 - This demo is a clip of a mouse in an Elevated Plus Maze arena.

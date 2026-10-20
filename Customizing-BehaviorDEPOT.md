@@ -2,7 +2,7 @@
 BehaviorDEPOT is written to be flexible to enable users to generate custom classifiers for unique behaviors or arena situations. 
 If you’re curious about any of the code, want to tweak it, or create your own classifier, first locate the MATLAB-managed toolbox installation folder through **Home > Add-Ons > Manage Add-Ons** and select BehaviorDEPOT. MATLAB determines this folder's physical path, which varies by operating system and user configuration. The installed toolbox includes the app and runtime code.
 
-For edits, clone or download the source repository rather than modifying the installed add-on. The editable v1.7 App Designer source is `BehaviorDEPOT_GUI_v1_7.mlapp`; open it in MATLAB App Designer to edit the GUI. Keep custom classifiers and experimental data in a separate project folder.
+For edits, clone or download the source repository rather than modifying the installed add-on. The editable v1.7 App Designer source is [`project files/BehaviorDEPOT_GUI_v1_7.mlapp`](https://github.com/DeNardoLab/BehaviorDEPOT/blob/main/project%20files/BehaviorDEPOT_GUI_v1_7.mlapp); open it in MATLAB App Designer to edit the GUI. The accompanying MATLAB project and packaging exclusions are in [`project files/`](https://github.com/DeNardoLab/BehaviorDEPOT/tree/main/project%20files). Keep custom classifiers and experimental data in a separate project folder.
 
 ## How to Build a Classifier
 
